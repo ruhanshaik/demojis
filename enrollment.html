@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enrollment | Jains International School</title>
+  <meta name="description" content="Send an enrollment enquiry to Jains International School.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="enrollment-page">
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="brand" href="index.html" aria-label="JAIN'S INTERNATIONAL SCHOOL home"><img src="assets/images/logo.png" alt="JAIN'S INTERNATIONAL SCHOOL logo"><span class="brand__text"><strong>JAIN'S</strong><span>INTERNATIONAL SCHOOL</span></span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="academics.html">Academics</a>
+  <a href="features.html">Features</a>
+  <div class="nav-dropdown">
+    <button class="nav-dropdown__toggle active" type="button" aria-expanded="false" aria-controls="explore-menu">
+      Explore
+      <svg class="nav-dropdown__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+    </button>
+    <div class="nav-dropdown__menu" id="explore-menu" aria-label="Explore links">
+      <a href="gallery.html">Gallery</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="enrollment.html" class="active" aria-current="page">Enrollment</a>
+    </div>
+  </div>
+  <a class="mobile-nav-cta btn btn--coral" href="#application-form">Join Our School <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a>
+</nav>
+      <a class="btn btn--coral" href="#application-form">Join Our School <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"></path></svg></a>
+      <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="nav-toggle__line nav-toggle__line--top" d="M4 6h16"/><path class="nav-toggle__line nav-toggle__line--middle" d="M4 12h16"/><path class="nav-toggle__line nav-toggle__line--bottom" d="M4 18h16"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="enrollment-hero">
+      <div class="container">
+        <p class="eyebrow">Admissions &amp; Enrollment</p>
+        <h1>Take the first step toward a <span>bright future.</span></h1>
+        <p>Tell us a little about your family and we’ll be in touch to help with the next steps.</p>
+      </div>
+    </section>
+    <section class="enrollment-section" aria-labelledby="enrollment-form-title">
+      <div class="container enrollment-layout">
+        <aside class="enrollment-visual">
+          <img src="assets/images/enroll.png" alt="Students learning together at Jains International School">
+          <div class="enrollment-visual__caption">
+            <p class="eyebrow">A place to learn and grow</p>
+            <h2>Every child deserves a confident start.</h2>
+          </div>
+        </aside>
+        <div class="enrollment-card" id="application-form">
+          <p class="eyebrow">Start an enquiry</p>
+          <h2 id="enrollment-form-title">Student information</h2>
+          <p class="enrollment-card__intro">Complete the form and our admissions team will contact you.</p>
+          <form class="enrollment-form" id="enrollment-form">
+            <div class="enrollment-fields">
+              <div class="enrollment-field">
+                <label for="student-name">Student’s full name</label>
+                <input id="student-name" name="studentName" type="text" autocomplete="name" maxlength="120" required>
+              </div>
+              <div class="enrollment-field">
+                <label for="parent-name">Parent or guardian’s name</label>
+                <input id="parent-name" name="parentName" type="text" autocomplete="name" maxlength="120" required>
+              </div>
+              <div class="enrollment-field">
+                <label for="mobile-number">Mobile number</label>
+                <input id="mobile-number" name="mobile" type="tel" inputmode="tel" autocomplete="tel" pattern="\+?[0-9]{8,15}" title="Use 8 to 15 digits, optionally prefixed by +." placeholder="e.g. +919876543210" required>
+              </div>
+              <div class="enrollment-field">
+                <label for="student-age">Student’s age</label>
+                <input id="student-age" name="age" type="number" min="3" max="18" step="1" inputmode="numeric" required>
+              </div>
+              <div class="enrollment-field">
+                <label for="current-school">Currently studying at</label>
+                <input id="current-school" name="currentSchool" type="text" maxlength="160" placeholder="Enter school name or “Not currently attending”" required>
+              </div>
+              <div class="enrollment-field">
+                <label for="grade">Grade applying for</label>
+                <select id="grade" name="grade" required>
+                  <option value="">Select a grade</option>
+                  <option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option>
+                  <option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option>
+                </select>
+              </div>
+              <div class="enrollment-field enrollment-field--wide">
+                <label for="home-address">Home address</label>
+                <textarea id="home-address" name="homeAddress" rows="3" maxlength="500" autocomplete="street-address" required></textarea>
+              </div>
+            </div>
+            <div class="enrollment-consent">
+              <input id="enrollment-consent" name="consent" type="checkbox" required>
+              <label for="enrollment-consent">I agree that Jains International School may use these details to contact me about enrollment.</label>
+            </div>
+            <div class="enrollment-trap" aria-hidden="true">
+              <label for="website">Leave this field empty</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <p class="enrollment-privacy">Please don’t include medical information or upload identity documents in this enquiry.</p>
+            <p class="enrollment-status" id="enrollment-status" role="status" aria-live="polite" hidden></p>
+            <div class="enrollment-actions">
+              <button class="btn enrollment-submit" type="submit">Send enrollment enquiry <span aria-hidden="true">→</span></button>
+              <a class="btn enrollment-contact" href="contact.html">Contact us</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer__grid">
+    <div><a class="brand" href="index.html"><img src="assets/images/logo.png" alt="JAIN'S INTERNATIONAL SCHOOL logo"><span class="brand__text"><strong>JAIN'S</strong><span>INTERNATIONAL SCHOOL</span></span></a><p>Little learners. Big possibilities. A place to learn, belong, and grow.</p><div class="footer-social-links"><a class="footer-social-link footer-social-link--whatsapp" href="https://wa.me/917338536709" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"><img src="assets/images/whatsapp.svg" alt=""></a><a class="footer-social-link footer-social-link--instagram" href="https://www.instagram.com/jainsinternational_school/" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><img src="assets/images/instagram.svg" alt=""></a><a class="footer-social-link footer-social-link--call" href="tel:+917338536709" aria-label="Call us"><img src="assets/images/phone.svg" alt=""></a></div></div>
+    <div><h3>Explore</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="academics.html">Academics</a></li><li><a href="features.html">Features</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+    <div><h3>For Families</h3><ul><li><a href="gallery.html">Gallery</a></li><li><a href="enrollment.html">Admissions &amp; Enrollment</a></li><li><a href="academics.html">Academic Calendar</a></li><li><a href="contact.html#accessibility">Accessibility &amp; Support</a></li></ul></div>
+    <div><h3>Say Hello</h3><address>JAIN'S INTERNATIONAL SCHOOL<br>1st Cross Rd, Kuvempu Nagar,<br>Ballari, Karnataka 583104<br><br>Phone: <a class="footer-contact-link" href="tel:+917338536709">+91 73385 36709</a><br>Email: <a class="footer-contact-link" href="mailto:info@jainsinternationalschool.edu.in">info@jainsinternationalschool.edu.in</a><br><br>Mon–Sat, 8:00 am–4:00 pm</address></div>
+  </div><div class="footer__bottom"><div class="container"><span>© 2026 JAIN'S INTERNATIONAL SCHOOL. Knowledge is Supreme.</span><span class="footer-credit">Built with love <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path></svg> by <a href="https://gmitech.in" target="_blank" rel="noopener noreferrer">GMI Tech</a></span></div></div></footer>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/enrollment.js"></script>
+</body>
+</html>
